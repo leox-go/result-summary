@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+  
+}
+body {
+    background-color: hsl(221, 100%, 96%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(221, 100%, 96%);
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 70%;
+    height: 100px;
+    background: linear-gradient( hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0) );
+}
+.resultbox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    width: 150px;
+    height: 240px;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+}
+.all{
+    display: flex;
+    flex-direction: row;
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    background-color: white;
+    word-spacing: 2px;
+}
+.reaction{
+    color: hsl(0, 100%, 67%);
+    background-color: hsl(0, 16%, 96%);
+    align-items: center ;
+    align-content: center;
+    justify-content: space-evenly;
+    border-radius: 8px;
+    padding: 10px ;
+    position: relative;
+    top: 8px
+}
+.memory{
+     color: hsl(39, 100%, 56%);
+    background-color: hwb(43 95% 3%);
+    opacity: 80px;
+    align-items: center ;
+    align-content: center;
+    justify-content: center;
+    padding: 7px;
+    border-radius: 8px;
+    position: relative;
+    top: 15px;
+
+}
+.verbal{
+    color: hsl(166, 100%, 37%);
+    background-color: hsl(165, 50%, 95%);
+    opacity: 80px;
+    align-items: center ;
+    align-content: center;
+    justify-content: center;
+    padding: 7px;
+    border-radius: 8px;
+    position: relative;
+    top: 25px;
+}
+.visual{
+    color: hsl(234, 85%, 45%);
+    background-color: hsl(236, 50%, 95%);
+    opacity: 80px;
+    align-items: center ;
+    align-content: center;
+    justify-content: center;
+    padding: 7px;
+    border-radius: 8px;
+    position: relative;
+    top: 40px;
+}
+.bot{
+    color: black;
+}
+.great{
+    padding-top: 10px;
+    padding-left: 20px;
+    text-align: center;justify-content: space-between;
+}
+.continue-box{
+    background-color: hsla(241, 72%, 46%, 0);
+    align-items: center ;
+    align-content: center;
+    justify-content: center;
+    padding: 7px;
+    border-radius: 8px;
+    position: relative;
+    top: 40px;
+}
+a {
+    text-decoration: none;
+}
+.link{
+    border-radius: 50px;
+    width: 200px;
+    height: 40px;
+    color: white;
+    border-style: none;
+    background-color:  hsl(224, 30%, 27%);
+    position: relative;
+    top: 8px;
+}
+.link:hover{
+    background-color:  hsla(256, 72%, 46%, 1);
+    cursor: pointer;
+    transition: .3s;
+}
